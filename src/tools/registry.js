@@ -1,3 +1,4 @@
+import unitsTool from './units/index.js';
 import dilutionTool from './dilution/index.js';
 import icpMsTool from './icp-ms/index.js';
 
@@ -10,6 +11,7 @@ import icpMsTool from './icp-ms/index.js';
  * 3. 把工具加到下方的 tools 陣列中即可！
  */
 export const tools = [
+  unitsTool,
   dilutionTool,
   icpMsTool
 ];
