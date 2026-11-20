@@ -13,6 +13,7 @@ let toastTimeout = null;
 // 工具圖標對應表
 const TOOL_ICONS = {
   'home': '🏠',
+  'merge': '📑',
   'units': '🔄',
   'dilution': '⚗️',
   'icp-ms': '📊'
