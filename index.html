@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的實驗室工具箱</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app" class="app-layout">
+      <!-- 側邊欄 (Sidebar) -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <div class="logo-icon">🧪</div>
+          <div>
+            <h1 class="app-title">我的實驗室工具箱</h1>
+            <span class="version-badge">v1.0.0</span>
+          </div>
+        </div>
+        
+        <div class="sidebar-section-title">工具清單</div>
+        
+        <nav class="tool-nav">
+          <ul id="tool-list" class="tool-list">
+            <!-- 由 main.js 依據 registry.js 動態產出 -->
+          </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+          <div class="secure-tag">
+            <span class="dot"></span> 純前端運算 ‧ 數據不外流
+          </div>
+        </div>
+      </aside>
+
+      <!-- 右側主工作區 (Main Content) -->
+      <main class="main-content">
+        <header class="content-header">
+          <h2 id="current-tool-title" class="current-title">請選擇工具</h2>
+          <p id="current-tool-desc" class="current-desc"></p>
+        </header>
+
+        <!-- 工具操作渲染容器 -->
+        <section id="tool-container" class="tool-workspace">
+          <!-- 小工具 HTML 會被插入到這裡 -->
+        </section>
+      </main>
+    </div>
+
+    <!-- 複製成功提示 (Toast) -->
+    <div id="toast" class="toast">已複製到剪貼簿！</div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
